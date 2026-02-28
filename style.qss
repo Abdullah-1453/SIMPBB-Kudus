@@ -1,0 +1,178 @@
+/* style.qss */
+
+/* Gaya Umum untuk QDialog */
+QDialog {
+    background-color: #f0f2f5; /* Latar belakang abu-abu muda */
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+/* Gaya untuk QLabel */
+QLabel {
+    color: #333333; /* Warna teks gelap */
+    font-family: "Segoe UI", sans-serif; /* Font modern */
+    font-size: 14px;
+}
+
+/* Gaya untuk QLineEdit */
+QLineEdit {
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    padding: 8px 10px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+}
+
+QLineEdit:focus {
+    border: 1px solid #4a90e2; /* Border biru saat fokus */
+}
+
+/* Gaya untuk QPushButton */
+QPushButton {
+    background-color: #4a90e2; /* Warna biru */
+    color: #ffffff; /* Warna teks putih */
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    min-width: 80px;
+}
+
+QPushButton:hover {
+    background-color: #357ABD; /* Warna biru lebih gelap saat hover */
+}
+
+QPushButton:pressed {
+    background-color: #285a8c; /* Warna biru sangat gelap saat ditekan */
+}
+
+/* Gaya untuk QGroupBox */
+QGroupBox {
+    font-size: 16px;
+    font-weight: bold;
+    color: #2c3e50; /* Warna judul groupbox */
+    margin-top: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left; /* Posisi judul */
+    padding: 0 5px;
+    left: 10px;
+}
+
+/* Gaya untuk QCheckBox */
+QCheckBox {
+    font-size: 13px;
+    color: #555555;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+}
+
+/* Gaya untuk QComboBox */
+QComboBox {
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    padding: 5px 10px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+}
+
+QComboBox::drop-down {
+    border: 0px; /* Hapus border dropdown */
+}
+
+QComboBox::down-arrow {
+    image: url(arrow_down.png); /* Ganti dengan ikon panah Anda jika ada */
+    width: 16px;
+    height: 16px;
+}
+
+/* Gaya untuk QListWidget */
+QListWidget {
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+}
+
+QListWidget::item {
+    padding: 5px;
+}
+
+QListWidget::item:selected {
+    background-color: #e0eaff; /* Latar belakang biru muda saat dipilih */
+    color: #4a90e2; /* Teks biru saat dipilih */
+}
+
+/* Gaya untuk QSpinBox, QDateEdit, QTimeEdit */
+QSpinBox, QDateEdit, QTimeEdit {
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    padding: 5px 10px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #333333;
+}
+
+QSpinBox::up-button, QDateEdit::up-button, QTimeEdit::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 16px;
+    border-left: 1px solid #d1d5db;
+}
+
+QSpinBox::down-button, QDateEdit::down-button, QTimeEdit::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 16px;
+    border-left: 1px solid #d1d5db;
+}
+
+QSpinBox::up-arrow, QDateEdit::up-arrow, QTimeEdit::up-arrow {
+    image: url(arrow_up.png); /* Ganti dengan ikon panah atas Anda */
+    width: 10px;
+    height: 10px;
+}
+
+QSpinBox::down-arrow, QDateEdit::down-arrow, QTimeEdit::down-arrow {
+    image: url(arrow_down.png); /* Ganti dengan ikon panah bawah Anda */
+    width: 10px;
+    height: 10px;
+}
+
+/* Gaya untuk QScrollArea */
+QScrollArea {
+    border: none;
+}
+
+QScrollArea > QWidget > QWidget { /* Konten di dalam scroll area */
+    background-color: transparent;
+}
+
+/* Gaya untuk QDialogButtonBox */
+QDialogButtonBox QPushButton {
+    min-width: 70px;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+QDialogButtonBox QPushButton[text="Cancel"] { /* Contoh menargetkan tombol "Cancel" */
+    background-color: #cccccc;
+    color: #333333;
+}
+
+QDialogButtonBox QPushButton[text="Cancel"]:hover {
+    background-color: #bbbbbb;
+}

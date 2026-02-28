@@ -1,0 +1,35 @@
+{
+    "geoserver": {
+        "url": "http://localhost:8080/geoserver",
+        "username": "admin",
+        "password": "geoserver"
+    },
+    "mv_to_base_table_mapping": {
+        "nama_mv_layer_qgis_anda": {
+            "wfs_url": "http://localhost:8080/geoserver/wfs",
+            "typename": "workspace:pbb_kudus"
+        },
+        "another_mv_layer": {
+            "wfs_url": "http://localhost:8080/geoserver/wfs",
+            "typename": "pbb_kudus"
+        }
+    },
+    "paths": {
+        "raster_basemap": "C:\\Users\\Yockie Taupan Putra\\AppData\\Roaming\\QGIS\\QGIS3\\profiles\\default\\python\\plugins\\SIMPBB-Kudus\\data\\citra\\csrst_kudus.ecw",
+        "users_db": "C:\\Users\\Yockie Taupan Putra\\AppData\\Local\\Programs\\Warp\\SIMPBB-Kudus\\data\\users.db"
+    },
+    "postgis": {
+        "host": "localhost",
+        "port": "5432",
+        "database": "postgres",
+        "user": "postgres",
+        "password": "postgres"
+    },
+    "base_table": {
+        "schema": "pbb",
+        "table": "objek_pajak",
+        "geometry_column": "geom",
+        "primary_key": "dnop",
+        "srid": 4326
+    }
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# QGIS
+*.qgs~
+*.qgz~
+
+# Data files
+data/users.db
+data/citra/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
+
+# Logs
+*.log
+modules/activity.log
+
+# Compiled resources (auto-generated)
+modules/resources_rc.py

@@ -1,0 +1,14 @@
+[general]
+name=SIMPBB-Kudus
+qgisMinimumVersion=3.4
+description=Plugin untuk mengelola otentikasi dan akses data PBB-P2 Kabupaten Kudus.
+version=0.1
+author=Yockie Taupan Putra
+email=yockie.taupan@example.com
+about=Plugin ini membantu mengelola akses pengguna untuk proyek PBB-P2 di Kabupaten Kudus.
+tracker=https://example.com/issues
+repository=https://example.com/repo
+icon=icon.png
+
+[experimental]
+experimental=False
